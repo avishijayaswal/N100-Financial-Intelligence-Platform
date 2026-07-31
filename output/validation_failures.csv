@@ -1,0 +1,3 @@
+rule_id,severity,message,company_id,year
+DQ-01,CRITICAL,Duplicate company_id found,2,
+DQ-01,CRITICAL,Duplicate company_id found,2,

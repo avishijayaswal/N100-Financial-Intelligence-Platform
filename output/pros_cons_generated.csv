@@ -1,0 +1,339 @@
+company_id,type,rule_id,text,confidence_pct
+ABB,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+ABB,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,68
+ABB,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+ABB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+ADANIENSOL,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+ADANIENSOL,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+ADANIENT,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+ADANIENT,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+ADANIENT,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+ADANIENT,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+ADANIGREEN,con,CON_01,Debt-to-equity ratio of 6.60 is elevated for a non-financial company and warrants monitoring.,100
+ADANIGREEN,pro,PRO_04,Revenue growing above 15% CAGR over five years reflects strong business momentum.,100
+ADANIGREEN,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+ADANIPORTS,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+ADANIPORTS,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+ADANIPOWER,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+ADANIPOWER,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+ADANIPOWER,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+ADANIPOWER,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+AMBUJACEM,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+AMBUJACEM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+AMBUJACEM,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,62
+APOLLOHOSP,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+APOLLOHOSP,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+APOLLOHOSP,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,81
+APOLLOHOSP,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+APOLLOHOSP,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+ASIANPAINT,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+ASIANPAINT,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+ASIANPAINT,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+ASIANPAINT,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,73
+ATGL,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+ATGL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,64
+AXISBANK,con,CON_01,Debt-to-equity ratio of 8.25 is elevated for a non-financial company and warrants monitoring.,100
+AXISBANK,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,98
+AXISBANK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+AXISBANK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+BAJAJ-AUTO,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+BAJAJ-AUTO,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+BAJAJ-AUTO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+BAJAJFINSV,con,CON_01,Debt-to-equity ratio of 4.79 is elevated for a non-financial company and warrants monitoring.,93
+BAJAJFINSV,con,CON_02,Free cash flow negative for three consecutive years raises concern about cash generation quality.,90
+BAJAJFINSV,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+BAJAJFINSV,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+BAJAJHLDNG,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+BAJAJHLDNG,pro,PRO_04,Revenue growing above 15% CAGR over five years reflects strong business momentum.,100
+BAJAJHLDNG,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+BAJAJHLDNG,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+BAJFINANCE,con,CON_01,Debt-to-equity ratio of 3.82 is elevated for a non-financial company and warrants monitoring.,61
+BAJFINANCE,con,CON_02,Free cash flow negative for three consecutive years raises concern about cash generation quality.,90
+BAJFINANCE,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+BAJFINANCE,pro,PRO_04,Revenue growing above 15% CAGR over five years reflects strong business momentum.,62
+BAJFINANCE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+BAJFINANCE,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,84
+BANKBARODA,con,CON_01,Debt-to-equity ratio of 12.14 is elevated for a non-financial company and warrants monitoring.,100
+BANKBARODA,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+BANKBARODA,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,62
+BANKBARODA,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+BANKBARODA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+BANKBARODA,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,71
+BANKBARODA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+BEL,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+BEL,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+BEL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+BEL,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+BHARTIARTL,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+BHARTIARTL,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+BHARTIARTL,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,92
+BHARTIARTL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+BHARTIARTL,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+BHEL,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+BHEL,con,CON_10,Return on capital employed below 10% suggests the business is generating weak returns.,67
+BHEL,con,CON_12,Revenue growing below 5% CAGR over five years suggests limited business momentum.,100
+BHEL,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+BOSCHLTD,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+BOSCHLTD,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+BOSCHLTD,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+BOSCHLTD,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,74
+BOSCHLTD,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,92
+BPCL,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+BPCL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,87
+BPCL,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,87
+BRITANNIA,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+BRITANNIA,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+BRITANNIA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+CANBK,con,CON_01,Debt-to-equity ratio of 14.87 is elevated for a non-financial company and warrants monitoring.,100
+CANBK,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+CANBK,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,84
+CANBK,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+CANBK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+CANBK,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,79
+CANBK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+CHOLAFIN,con,CON_01,Debt-to-equity ratio of 6.86 is elevated for a non-financial company and warrants monitoring.,100
+CHOLAFIN,con,CON_02,Free cash flow negative for three consecutive years raises concern about cash generation quality.,90
+CHOLAFIN,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+CHOLAFIN,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+CHOLAFIN,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+CIPLA,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+CIPLA,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+CIPLA,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+CIPLA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+CIPLA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,66
+COALINDIA,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+COALINDIA,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+COALINDIA,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+COALINDIA,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+COALINDIA,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,79
+DABUR,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+DABUR,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+DABUR,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+DIVISLAB,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+DIVISLAB,con,CON_09,Earnings per share have declined for three consecutive years.,85
+DIVISLAB,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+DLF,con,CON_12,Revenue growing below 5% CAGR over five years suggests limited business momentum.,100
+DLF,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+DLF,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+DMART,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+DMART,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+DRREDDY,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+DRREDDY,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+DRREDDY,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+DRREDDY,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,84
+EICHERMOT,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+EICHERMOT,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+EICHERMOT,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+EICHERMOT,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,80
+EICHERMOT,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,89
+GAIL,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+GAIL,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+GAIL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+GODREJCP,con,CON_04,Company reported a net loss in the most recent financial year.,100
+GODREJCP,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+GRASIM,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+GRASIM,con,CON_09,Earnings per share have declined for three consecutive years.,85
+GRASIM,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,85
+GRASIM,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,91
+HAL,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+HAL,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+HAL,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HAL,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,78
+HAL,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,89
+HAVELLS,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+HAVELLS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HCLTECH,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+HCLTECH,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+HCLTECH,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HDFCBANK,con,CON_01,Debt-to-equity ratio of 6.81 is elevated for a non-financial company and warrants monitoring.,100
+HDFCBANK,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+HDFCBANK,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,78
+HDFCLIFE,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+HDFCLIFE,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+HDFCLIFE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HEROMOTOCO,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+HEROMOTOCO,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+HEROMOTOCO,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+HEROMOTOCO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HEROMOTOCO,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,64
+HINDALCO,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+HINDALCO,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+HINDALCO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HINDUNILVR,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+HINDUNILVR,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+HINDUNILVR,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+HINDUNILVR,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+HINDUNILVR,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,77
+ICICIBANK,con,CON_01,Debt-to-equity ratio of 6.45 is elevated for a non-financial company and warrants monitoring.,100
+ICICIBANK,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+ICICIBANK,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+ICICIBANK,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+ICICIBANK,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+ICICIBANK,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+ICICIGI,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+ICICIGI,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+ICICIGI,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+ICICIGI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+ICICIPRULI,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+ICICIPRULI,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+ICICIPRULI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+INDIGO,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+INDIGO,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+INDIGO,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+INDIGO,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+INDIGO,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+INDIGO,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,76
+INDIGO,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+INDIGO,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+INDIGO,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+INDUSINDBK,con,CON_01,Debt-to-equity ratio of 6.89 is elevated for a non-financial company and warrants monitoring.,100
+INDUSINDBK,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+INDUSINDBK,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,68
+INFY,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+INFY,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,69
+INFY,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+INFY,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+INFY,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,70
+IOC,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+IOC,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+IRCTC,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+IRCTC,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+IRCTC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+IRCTC,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,90
+IRFC,con,CON_01,Debt-to-equity ratio of 8.38 is elevated for a non-financial company and warrants monitoring.,100
+IRFC,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+ITC,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+ITC,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+ITC,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+ITC,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,75
+JINDALSTEL,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+JINDALSTEL,con,CON_12,Revenue growing below 5% CAGR over five years suggests limited business momentum.,72
+JINDALSTEL,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+JIOFIN,con,CON_10,Return on capital employed below 10% suggests the business is generating weak returns.,78
+JIOFIN,pro,PRO_03,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,100
+JIOFIN,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+JIOFIN,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+JSWENERGY,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+JSWENERGY,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+JSWENERGY,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,78
+JSWSTEEL,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+JSWSTEEL,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+KOTAKBANK,con,CON_01,Debt-to-equity ratio of 4.00 is elevated for a non-financial company and warrants monitoring.,67
+KOTAKBANK,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+LICI,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+LICI,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+LICI,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+LICI,pro,PRO_03,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,100
+LICI,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+LICI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+LICI,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+LODHA,con,CON_12,Revenue growing below 5% CAGR over five years suggests limited business momentum.,100
+LODHA,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+LT,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+LT,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+LT,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+LTIM,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+LTIM,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+LTIM,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+LTIM,pro,PRO_04,Revenue growing above 15% CAGR over five years reflects strong business momentum.,100
+LTIM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+LTIM,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,81
+M&M,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+M&M,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+MARUTI,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+MARUTI,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+MARUTI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+MARUTI,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,87
+MOTHERSON,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+MOTHERSON,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+NAUKRI,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+NAUKRI,con,CON_10,Return on capital employed below 10% suggests the business is generating weak returns.,64
+NAUKRI,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+NESTLEIND,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+NESTLEIND,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+NESTLEIND,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+NESTLEIND,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+NESTLEIND,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,62
+NHPC,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+NHPC,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+NHPC,con,CON_12,Revenue growing below 5% CAGR over five years suggests limited business momentum.,72
+NHPC,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+NHPC,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+NTPC,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+NTPC,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+ONGC,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+ONGC,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+PFC,con,CON_01,Debt-to-equity ratio of 8.52 is elevated for a non-financial company and warrants monitoring.,100
+PFC,con,CON_06,Interest coverage ratio below 1.5x indicates the company may struggle to service debt.,61
+PFC,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+PIDILITIND,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+PIDILITIND,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+PNB,con,CON_10,Return on capital employed below 10% suggests the business is generating weak returns.,84
+PNB,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+PNB,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,88
+POWERGRID,con,CON_12,Revenue growing below 5% CAGR over five years suggests limited business momentum.,61
+POWERGRID,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+POWERGRID,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+RECLTD,con,CON_01,Debt-to-equity ratio of 6.42 is elevated for a non-financial company and warrants monitoring.,100
+RECLTD,con,CON_02,Free cash flow negative for three consecutive years raises concern about cash generation quality.,90
+RECLTD,pro,PRO_05,Operating profit margin above 25% indicates strong pricing power and cost discipline.,100
+RELIANCE,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+RELIANCE,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,74
+SBILIFE,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+SBILIFE,pro,PRO_03,Debt-free balance sheet provides financial flexibility and eliminates interest burden.,100
+SBILIFE,pro,PRO_04,Revenue growing above 15% CAGR over five years reflects strong business momentum.,62
+SBILIFE,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+SBIN,con,CON_06,Interest coverage ratio below 1.5x indicates the company may struggle to service debt.,76
+SBIN,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+SBIN,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+SBIN,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+SHREECEM,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+SHREECEM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,98
+SHRIRAMFIN,con,CON_01,Debt-to-equity ratio of 3.99 is elevated for a non-financial company and warrants monitoring.,66
+SHRIRAMFIN,con,CON_02,Free cash flow negative for three consecutive years raises concern about cash generation quality.,90
+SHRIRAMFIN,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+SIEMENS,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+SIEMENS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+SUNPHARMA,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+SUNPHARMA,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+SUNPHARMA,pro,PRO_08,Consistent dividend yield above 2% backed by positive free cash flow.,63
+SUNPHARMA,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,96
+SUNPHARMA,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,69
+TATACONSUM,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+TATACONSUM,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+TATACONSUM,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+TATAMOTORS,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+TATAMOTORS,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+TATAPOWER,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+TATAPOWER,pro,PRO_99,Business maintains stable operations despite limited standout financial signals.,61
+TATASTEEL,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+TATASTEEL,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+TATASTEEL,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+TATASTEEL,con,CON_09,Earnings per share have declined for three consecutive years.,85
+TATASTEEL,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+TCS,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+TCS,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,100
+TCS,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+TCS,pro,PRO_07,Very high interest coverage ratio reflects negligible financial stress from debt servicing.,100
+TCS,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,78
+TECHM,con,CON_03,Operating margins declining for three consecutive years suggest pricing or cost pressure.,85
+TECHM,con,CON_05,Revenue contraction over two consecutive years indicates demand weakness or market share loss.,80
+TECHM,con,CON_09,Earnings per share have declined for three consecutive years.,85
+TECHM,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+TITAN,con,CON_08,"Debt-to-equity ratio has increased over the last three years, indicating rising financial leverage.",85
+TITAN,pro,PRO_01,Consistently high return on equity above 20% demonstrates exceptional capital efficiency.,63
+TITAN,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+TORNTPHARM,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+TORNTPHARM,pro,PRO_02,Strong free cash flow generation over five years signals healthy business fundamentals.,95
+TORNTPHARM,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+TORNTPHARM,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+TORNTPHARM,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+TRENT,con,CON_99,Future execution and valuation should continue to be monitored despite current performance.,61
+TRENT,pro,PRO_04,Revenue growing above 15% CAGR over five years reflects strong business momentum.,100
+TRENT,pro,PRO_06,Net profit compounding above 20% over five years creates significant shareholder value.,100
+TRENT,pro,PRO_09,Earnings per share growing above 15% CAGR indicates strong earnings quality and compounding.,100
+TRENT,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,100
+TRENT,pro,PRO_11,Revenue growing slower than profits shows improving operating leverage and scale benefits.,100
+TVSMOTOR,con,CON_01,Debt-to-equity ratio of 3.83 is elevated for a non-financial company and warrants monitoring.,61
+TVSMOTOR,con,CON_02,Free cash flow negative for three consecutive years raises concern about cash generation quality.,90
+TVSMOTOR,pro,PRO_10,Return on equity improving for three consecutive years shows strengthening business quality.,96

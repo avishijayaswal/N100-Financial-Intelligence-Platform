@@ -1,0 +1,8 @@
+company_id,company_name,broad_sector,metric,value,z_score,severity
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,net_profit_margin_pct,432.7262044653349,4.498,Critical
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,Financials,interest_coverage,3764.5,3.589,High
+ADANIGREEN,Adani Green Energy Ltd,Energy,debt_to_equity,6.595281675818589,3.143,High
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,return_on_equity_pct,892.57,3.472,High
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,asset_turnover,56.38625204582652,3.473,High
+PNB,Punjab National Bank,Financials,return_on_equity_pct,61.32,3.249,High
+PNB,Punjab National Bank,Financials,asset_turnover,1.5070262950629396,4.234,Critical

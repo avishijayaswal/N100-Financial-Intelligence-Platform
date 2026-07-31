@@ -1,0 +1,52 @@
+company_id,metric_type,period_years,parsed_value,computed_value,difference_pct,status,reason
+HDFCBANK,Revenue CAGR,10,21.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,PAT CAGR,10,22.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,Stock Price CAGR,10,15.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,ROE,10,17.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,Revenue CAGR,5,22.0,21.95,0.05,PASS,
+HDFCBANK,PAT CAGR,5,23.0,23.87,0.87,PASS,
+HDFCBANK,Stock Price CAGR,5,8.0,,,SKIPPED,Metric not available for validation
+HDFCBANK,ROE,5,17.0,,,SKIPPED,Metric not available for validation
+HDFCBANK,Revenue CAGR,3,30.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,PAT CAGR,3,26.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,Stock Price CAGR,3,8.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,ROE,3,17.0,,,SKIPPED,No matching KPI stored in financial_ratios
+HDFCBANK,Stock Price CAGR,1,13.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,Revenue CAGR,10,12.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,PAT CAGR,10,9.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,Stock Price CAGR,10,15.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,ROE,10,27.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,Revenue CAGR,5,13.0,13.2,0.2,PASS,
+INFY,PAT CAGR,5,11.0,11.24,0.24,PASS,
+INFY,Stock Price CAGR,5,22.0,,,SKIPPED,Metric not available for validation
+INFY,ROE,5,29.0,,,SKIPPED,Metric not available for validation
+INFY,Revenue CAGR,3,5.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,PAT CAGR,3,10.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,Stock Price CAGR,3,4.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,ROE,3,31.0,,,SKIPPED,No matching KPI stored in financial_ratios
+INFY,Stock Price CAGR,1,27.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,Revenue CAGR,10,23.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,PAT CAGR,10,9.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,Stock Price CAGR,10,9.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,ROE,10,16.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,Revenue CAGR,5,24.0,24.23,0.23,PASS,
+SBILIFE,PAT CAGR,5,6.0,7.37,1.37,PASS,
+SBILIFE,Stock Price CAGR,5,8.0,,,SKIPPED,Metric not available for validation
+SBILIFE,ROE,5,14.0,,,SKIPPED,Metric not available for validation
+SBILIFE,Revenue CAGR,3,17.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,PAT CAGR,3,9.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,Stock Price CAGR,3,7.0,,,SKIPPED,No matching KPI stored in financial_ratios
+SBILIFE,ROE,3,13.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,Revenue CAGR,10,11.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,PAT CAGR,10,9.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,Stock Price CAGR,10,14.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,ROE,10,40.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,Revenue CAGR,5,10.0,10.46,0.46,PASS,
+TCS,PAT CAGR,5,8.0,7.87,0.13,PASS,
+TCS,Stock Price CAGR,5,16.0,,,SKIPPED,Metric not available for validation
+TCS,ROE,5,44.0,,,SKIPPED,Metric not available for validation
+TCS,Revenue CAGR,3,14.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,PAT CAGR,3,12.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,Stock Price CAGR,3,8.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,ROE,3,47.0,,,SKIPPED,No matching KPI stored in financial_ratios
+TCS,Stock Price CAGR,1,16.0,,,SKIPPED,No matching KPI stored in financial_ratios
